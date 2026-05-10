@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design system — Douglas Ferreira Psicologia
+   Palette: bege, areia, verde sálvia, oliva suave, grafite.
+   All colors HSL.
+*/
+
+@layer base {
+  :root {
+    /* Surfaces */
+    --background: 38 38% 96%;          /* warm cream */
+    --foreground: 200 14% 18%;         /* graphite */
+
+    --surface: 36 30% 92%;             /* sand */
+    --surface-soft: 38 40% 98%;        /* near-white warm */
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 14% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 14% 18%;
+
+    /* Brand */
+    --primary: 96 14% 32%;             /* sage / olive deep */
+    --primary-foreground: 38 40% 98%;
+    --primary-soft: 96 18% 78%;
+
+    --secondary: 36 28% 86%;           /* sand */
+    --secondary-foreground: 200 14% 18%;
+
+    --accent: 80 18% 56%;              /* soft olive */
+    --accent-foreground: 38 40% 98%;
+
+    --muted: 36 22% 90%;
+    --muted-foreground: 200 8% 38%;
+
+    --whatsapp: 142 56% 42%;
+    --whatsapp-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 36 18% 86%;
+    --input: 36 18% 86%;
+    --ring: 96 14% 32%;
+
+    --radius: 1.25rem;
+
+    /* Gradients */
+    --gradient-warm: linear-gradient(135deg, hsl(38 40% 96%) 0%, hsl(36 30% 92%) 60%, hsl(96 18% 88%) 100%);
+    --gradient-sage: linear-gradient(135deg, hsl(96 18% 92%) 0%, hsl(80 18% 84%) 100%);
+    --gradient-hero: radial-gradient(ellipse at top right, hsl(80 22% 80% / 0.5), transparent 60%),
+                     radial-gradient(ellipse at bottom left, hsl(36 40% 88% / 0.7), transparent 55%),
+                     hsl(38 38% 96%);
+
+    /* Shadows */
+    --shadow-soft: 0 10px 40px -20px hsl(96 20% 25% / 0.18);
+    --shadow-card: 0 4px 24px -8px hsl(200 14% 18% / 0.08), 0 1px 2px hsl(200 14% 18% / 0.04);
+    --shadow-elegant: 0 30px 80px -40px hsl(96 30% 20% / 0.35);
+
+    /* Motion */
+    --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* Sidebar (unused but kept) */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: 'ss01', 'cv11';
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-warm { background: var(--gradient-warm); }
+  .bg-gradient-sage { background: var(--gradient-sage); }
+  .shadow-soft { box-shadow: var(--shadow-soft); }
+  .shadow-card { box-shadow: var(--shadow-card); }
+  .shadow-elegant { box-shadow: var(--shadow-elegant); }
+  .transition-soft { transition: all 0.5s var(--ease-soft); }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s var(--ease-soft), transform 0.9s var(--ease-soft);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Organic blob shape */
+  .blob {
+    border-radius: 42% 58% 63% 37% / 45% 40% 60% 55%;
+  }
+  .blob-2 {
+    border-radius: 58% 42% 33% 67% / 55% 60% 40% 45%;
+  }
+}

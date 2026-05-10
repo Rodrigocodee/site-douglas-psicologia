@@ -1,0 +1,17 @@
+{
+  "name": "Douglas Ferreira Psicologia",
+  "short_name": "Douglas Ferreira Psicologia",
+  "description": "Atendimento psicológico acolhedor, ético e humanizado com Douglas Ferreira, Psicólogo Clínico.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe5",
+  "theme_color": "#4f5d44",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

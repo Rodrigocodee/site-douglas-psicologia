@@ -1,0 +1,52 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Douglas Ferreira Psicologia</title>
+  <desc id="desc">Ilustracao linear de um cerebro ao lado de uma flor.</desc>
+  <defs>
+    <linearGradient id="logoStroke" x1="110" y1="60" x2="388" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00503F"/>
+      <stop offset="0.5" stop-color="#0B5A52"/>
+      <stop offset="1" stop-color="#3A147E"/>
+    </linearGradient>
+    <style>
+      .line{stroke:url(#logoStroke);stroke-width:15;stroke-linecap:round;stroke-linejoin:round}
+      .fine{stroke:url(#logoStroke);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <path class="line" d="M219 84c-31-19-72-2-81 33-30-3-53 18-56 48-24 11-38 38-30 65-22 18-26 51-8 74-12 29 1 63 30 77 4 33 34 56 67 51 15 28 51 39 80 23"/>
+  <path class="line" d="M221 84c41 27 45 82 40 126-4 41-1 78 6 119 6 36 2 77-36 126"/>
+  <path class="fine" d="M137 117c20 1 35 12 43 30"/>
+  <path class="fine" d="M84 166c21-3 39 5 51 22"/>
+  <path class="fine" d="M57 231c18-6 39 1 51 17"/>
+  <path class="fine" d="M73 306c20-1 37 10 46 27"/>
+  <path class="fine" d="M136 386c12 17 31 25 53 22"/>
+  <path class="fine" d="M148 151c-15 17-18 38-8 57"/>
+  <path class="fine" d="M202 126c-22 8-36 24-40 47"/>
+  <path class="fine" d="M198 218c-28-9-57 4-71 29"/>
+  <path class="fine" d="M220 279c-24-12-55-5-72 17"/>
+  <path class="fine" d="M212 355c-28-8-56 5-70 31"/>
+  <path class="fine" d="M236 217c-23 5-41 21-48 43"/>
+  <path class="fine" d="M229 309c-28 1-51 18-61 44"/>
+  <path class="fine" d="M231 455c-5-41-3-76 6-105"/>
+  <path class="line" d="M277 456c8-70 24-143 54-210 26-58 62-112 114-156"/>
+  <path class="line" d="M332 253c35-46 100-57 138-21-5 61-61 100-119 82"/>
+  <path class="fine" d="M351 306c29-12 57-36 91-71"/>
+  <path class="fine" d="M359 245c17-8 36-5 52 8"/>
+  <path class="fine" d="M407 219c-5 18-4 36 4 53"/>
+  <path class="fine" d="M448 237c-14 9-25 22-32 39"/>
+  <path class="fine" d="M344 273c-10 19-11 37-3 55"/>
+  <path class="fine" d="M309 323c25-7 48-1 67 17"/>
+  <path class="fine" d="M290 382c22-20 51-27 82-19"/>
+  <path class="fine" d="M361 412c23-24 53-34 88-28"/>
+  <path class="fine" d="M385 170c-29-24-38-66-20-102 38 13 62 49 59 89"/>
+  <path class="fine" d="M390 165c-4-27-10-52-20-76"/>
+  <path class="fine" d="M446 91c-2-45 24-82 66-98 9 45-9 89-48 115"/>
+  <path class="fine" d="M452 94c13-25 29-47 49-66"/>
+  <path class="fine" d="M373 229c8 22 26 38 53 47"/>
+  <path class="fine" d="M313 377c-22-1-41 8-56 25"/>
+  <path class="fine" d="M383 419c-27-3-51 5-72 24"/>
+  <path class="fine" d="M390 206c4-16 14-28 29-35"/>
+  <path class="fine" d="M438 214c3-16 11-28 24-36"/>
+  <circle cx="419" cy="190" r="8" fill="#074F43"/>
+  <circle cx="441" cy="188" r="8" fill="#075046"/>
+  <circle cx="457" cy="205" r="8" fill="#075046"/>
+</svg>
